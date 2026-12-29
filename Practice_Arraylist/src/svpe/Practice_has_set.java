@@ -1,0 +1,20 @@
+package svpe;
+import java.util.*;
+public class Practice_has_set {
+	
+	    public static void main(String[] args) {
+	        HashSet<Integer> a = new HashSet<>();
+	        System.out.println("HashSet Elements:");
+	        a.add(101);
+	        a.add(102);
+	        a.add(103);
+	        a.add(104);
+	        a.add(105);
+	        a.add(103);
+	        a.remove(102);
+	        a.add(106);
+	        a.forEach(b -> System.out.println(b));
+	        System.out.println("Does 104 exist: " + a.contains(104));
+	        System.out.println("Total Elements: " + a.size());
+	    }
+}
