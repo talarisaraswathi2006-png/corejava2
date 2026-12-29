@@ -1,6 +1,5 @@
 
 package inheritence;
-
 class A {
 
     void run() {
@@ -8,7 +7,6 @@ class A {
     }
 
 }
-
 class B extends A {
 
     void run() {
@@ -23,18 +21,14 @@ class B extends A {
 
 class C extends A {
 
-}
+	public void stop() {
+		// TODO Auto-generated method stub
+		
+	}
 
-public class Demo1 {
-
-    public static void main(String[] args) {
-
-        B b = new B();
-
-        b.run();
-
-        b.stop();
-
-    }
+	public void dance() {
+		// TODO Auto-generated method stub
+		
+	}
 
 }

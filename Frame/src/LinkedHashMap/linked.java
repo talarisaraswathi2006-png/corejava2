@@ -11,10 +11,9 @@ public class linked {
 		students.put(1001, "thoyajakshi");
 		students.put(1002, "saraswathi");
 		
-		Object student;
-		Object[] key = ((Object) student).KeySet().toArray());
+		Object[] key = students.keySet().toArray();
 		
-		for (object k : Key) {
+		for (Object k : key) {
 			System.out.println(k);
 			
 		}

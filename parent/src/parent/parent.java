@@ -1,22 +1,32 @@
+
 package parent;
 
 public class parent {
-	int number=100;
-	void display() {
-		System.out.println("parent method");
-	}
 
+    int number = 100;
+
+    void display() {
+        System.out.println("Parent method");
+    }
 }
-class Child extends Parent{
-	int number=200;
-	void show() {
-		System.out.println("Child number: " + number);
-		System.out.println("Parent number: " +suer number);
-		super = display;
-	}
-	Public static void main(String[] args) {
-		child c = new child();
-		c.show();
-		
-	}
+
+class Child extends Parent {
+
+    int number = 200;
+
+    void show() {
+
+        System.out.println("Child number: " + number);
+
+        System.out.println("Parent number: " + super.number);
+
+        super.display();
+    }
+
+    public static void main(String[] args) {
+
+        Child c = new Child();
+
+        c.show();
+    }
 }
